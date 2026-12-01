@@ -23,29 +23,15 @@ Pulumi provider tested to work against Kong 2.X.
 ## Usage
 
 To configure the provider:
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime:
-config:
-    kong:kongAdminUri:
-        value: http://localhost:8001
-
+```bash
+pulumi config set kong:kongAdminUri http://localhost:8001
 ```
 
 Optionally you can configure Username and Password for BasicAuth:
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime:
-config:
-    kong:kongAdminPassword:
-        value: yourpass
-    kong:kongAdminUri:
-        value: http://localhost:8001
-    kong:kongAdminUsername:
-        value: youruser
-
+```bash
+pulumi config set kong:kongAdminUri http://localhost:8001
+pulumi config set kong:kongAdminUsername youruser
+pulumi config set kong:kongAdminPassword yourpass
 ```
 ## Configuration Reference
 
